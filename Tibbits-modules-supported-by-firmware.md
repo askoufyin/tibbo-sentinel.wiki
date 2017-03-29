@@ -1,6 +1,3 @@
-# Tibbo Sentinel Wiki
-## List of the Tibbits supported by firmware
-
 | Tibbit number | Lines/Channels | Direction | Purpose |
 |---------------|-----------|---------------|---------|
 | #00-1 | 4 | in/out | GPIO, I2C sensors |
