@@ -6,7 +6,7 @@ Tibbo Project System (TPS) uses small modules, called *Tibbits*, which implement
 
 Tibbo Project System comes in two sizes: TPS2 and TPS3. Both variants have the same CPU and amount of memory, differing just by the number of slots, where Tibbit modules can be installed. Also, TPS2 have the variant with LCD.
 
-We have several pre-built hardware configurations for different cases of use - data center monitoring, smart homes, etc. You can find and purchase them in our web-store. But if you can't find suitable configuration, don't worry! Because our device by nature is very flexible in the means of hardware, you can build your box according to your needs. Just install Tibbits with required functionality. List of the supported Tibbits and their properties [you can find on this Wiki page.](https://github.com/askoufyin/tibbo-sentinel/wiki/Tibbits,-supported-by-firmware) 
+We have several pre-built hardware configurations for different cases of use - data center monitoring, smart homes, etc. You can find and purchase them in our web-store. But if you can't find suitable configuration, don't worry! Because our device by nature is very flexible in the means of hardware, you can build your box according to your needs. Just install Tibbits with required functionality. List of the supported Tibbits and their properties [you can find on this Wiki page.](https://github.com/askoufyin/tibbo-sentinel/wiki/Tibbits-modules-supported-by-firmware) 
 
 To handle time-critical tasks we use our Tibbit #31 (PIC16F1824 coprocessor) which runs its own firmware. For now, only two types of the firmware is implemented:
 
